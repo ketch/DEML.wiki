@@ -5,3 +5,5 @@ Run Julia in a Jupyter notebook in the cloud, for free: [juliabox.com](http://ju
 [Learn Julia](https://julialang.org/learning/) (lots of resources)
 
 [MATLAB-Python-Julia cheatsheet](https://cheatsheets.quantecon.org/)
+
+[Julia performance tips](https://docs.julialang.org/en/v1/manual/performance-tips/) -- the most useful parts for scientific computing are near the bottom.
