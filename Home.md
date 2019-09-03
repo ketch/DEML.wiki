@@ -1,6 +1,3 @@
-Welcome to the DEML wiki!
-
-
 [[Julia resources]]
 
 - Class 1 resources:
