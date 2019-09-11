@@ -9,3 +9,6 @@
     - [Cybenko UAT paper](http://www.cs.cmu.edu/afs/cs/user/bhiksha/WWW/courses/deeplearning/Fall.2016/pdfs/Cybenko.pdf)
 - Class 3-4 resources:
     - [PyTorch MNIST tutorial](https://github.com/kaust-vislab/pytorch-tutorials/tree/master/mnist)
+- Class 5: Residual networks
+    - [Original ResNet paper](https://arxiv.org/pdf/1512.03385.pdf)
+    - [Helpful blog post](https://towardsdatascience.com/an-overview-of-resnet-and-its-variants-5281e2f56035)
