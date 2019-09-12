@@ -14,3 +14,4 @@
     - [Helpful blog post](https://towardsdatascience.com/an-overview-of-resnet-and-its-variants-5281e2f56035)
     - [Gradient descent with momentum](http://citeseerx.ist.psu.edu/viewdoc/download?doi=10.1.1.57.5612&rep=rep1&type=pdf)
     - [PyTorch implementation of ResNet](https://github.com/a-martyn/resnet) (there are several, but this one was the most useful to me)
+    - [Blog post on visualizing the filters in a CNN](https://towardsdatascience.com/a-journey-into-convolutional-neural-network-visualization-1abc71605209)
