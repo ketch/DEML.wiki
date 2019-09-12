@@ -15,3 +15,5 @@
     - [Gradient descent with momentum](http://citeseerx.ist.psu.edu/viewdoc/download?doi=10.1.1.57.5612&rep=rep1&type=pdf)
     - [PyTorch implementation of ResNet](https://github.com/a-martyn/resnet) (there are several, but this one was the most useful to me)
     - [Blog post on visualizing the filters in a CNN](https://towardsdatascience.com/a-journey-into-convolutional-neural-network-visualization-1abc71605209)
+    - [Residual Networks Behave Like Ensembles of
+Relatively Shallow Networks](https://arxiv.org/pdf/1605.06431.pdf)
