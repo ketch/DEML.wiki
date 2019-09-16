@@ -17,3 +17,8 @@
     - [Blog post on visualizing the filters in a CNN](https://towardsdatascience.com/a-journey-into-convolutional-neural-network-visualization-1abc71605209)
     - [Residual Networks Behave Like Ensembles of
 Relatively Shallow Networks](https://arxiv.org/pdf/1605.06431.pdf)
+- Class 3 resources:
+    - [An introduction to RNNs](https://medium.com/explore-artificial-intelligence/an-introduction-to-recurrent-neural-networks-72c97bf0912)
+    - [The Unreasonable Effectiveness of Recurrent Neural Networks
+](https://karpathy.github.io/2015/05/21/rnn-effectiveness/) -- very long, but good
+    - [Understanding LSTMs](http://colah.github.io/posts/2015-08-Understanding-LSTMs/) -- short and excellent explanation
