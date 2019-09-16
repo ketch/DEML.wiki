@@ -22,3 +22,4 @@ Relatively Shallow Networks](https://arxiv.org/pdf/1605.06431.pdf)
     - [The Unreasonable Effectiveness of Recurrent Neural Networks
 ](https://karpathy.github.io/2015/05/21/rnn-effectiveness/) -- very long, but good
     - [Understanding LSTMs](http://colah.github.io/posts/2015-08-Understanding-LSTMs/) -- short and excellent explanation
+    - [Recurrent neural network grammars](https://arxiv.org/pdf/1602.07776.pdf)
