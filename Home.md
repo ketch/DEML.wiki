@@ -25,4 +25,3 @@ Relatively Shallow Networks](https://arxiv.org/pdf/1605.06431.pdf)
         - [100-line Python  implementation of RNN for learning sequences of characters](https://gist.github.com/karpathy/d4dee566867f8291f086)
         - [Fancier implementation of the same thing with Torch](https://github.com/karpathy/char-rnn)
     - [Understanding LSTMs](http://colah.github.io/posts/2015-08-Understanding-LSTMs/) -- short and excellent explanation
-    - [Recurrent neural network grammars](https://arxiv.org/pdf/1602.07776.pdf)
