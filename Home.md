@@ -1,5 +1,3 @@
-[[Exercises]]
-
 [[Julia resources]]
 
 - Class 1 resources:
