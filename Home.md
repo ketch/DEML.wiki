@@ -26,3 +26,4 @@ Relatively Shallow Networks](https://arxiv.org/pdf/1605.06431.pdf)
 - Class 7 resources:
     - [Neural ODEs paper](https://papers.nips.cc/paper/7892-neural-ordinary-differential-equations.pdf)
     - [Nice explanation of the paper](https://towardsdatascience.com/paper-summary-neural-ordinary-differential-equations-37c4e52df128)
+    - [PyTorch implementation of techniques from the paper](https://github.com/rtqichen/torchdiffeq)
