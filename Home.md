@@ -29,5 +29,5 @@ Relatively Shallow Networks](https://arxiv.org/pdf/1605.06431.pdf)
     - [PyTorch implementation of techniques from the paper](https://github.com/rtqichen/torchdiffeq)
 - Class 8 resources:
     - [Section 3.1 of this paper](https://epubs.siam.org/doi/pdf/10.1137/151002769)
-    - Section I.14 of Hairer, Norsett, & Wanner
+    - [Section I.14 of Hairer, Norsett, & Wanner](https://link.springer.com/book/10.1007%2F978-3-540-78862-1)
     - [An Introduction to the Adjoint Approach to Design](https://link.springer.com/content/pdf/10.1023/A:1011430410075.pdf)
