@@ -27,3 +27,7 @@ Relatively Shallow Networks](https://arxiv.org/pdf/1605.06431.pdf)
     - [Neural ODEs paper](https://papers.nips.cc/paper/7892-neural-ordinary-differential-equations.pdf)
     - [Nice explanation of the paper](https://towardsdatascience.com/paper-summary-neural-ordinary-differential-equations-37c4e52df128)
     - [PyTorch implementation of techniques from the paper](https://github.com/rtqichen/torchdiffeq)
+- Class 8 resources:
+    - [Section 3.1 of this paper](https://epubs.siam.org/doi/pdf/10.1137/151002769)
+    - Section I.14 of Hairer, Norsett, & Wanner
+    - [An Introduction to the Adjoint Approach to Design](https://link.springer.com/content/pdf/10.1023/A:1011430410075.pdf)
