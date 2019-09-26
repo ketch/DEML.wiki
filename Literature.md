@@ -12,7 +12,7 @@ networks (2018)](https://www.aaai.org/ocs/index.php/AAAI/AAAI18/paper/download/1
   - [Machine learning: Deepest
 learning as statistical data assimilation problems (2018)](https://www.mitpressjournals.org/doi/full/10.1162/neco_a_01094)
   - [Deep Limits of Residual Neural Networks (2019)](https://arxiv.org/abs/1810.11741)
-  - [Deep learning as optimal control problems: models and numerical methods (2019)](https://arxiv.org/pdf/1904.05657.pdf)
+  - (EvS) [Deep learning as optimal control problems: models and numerical methods (2019)](https://arxiv.org/pdf/1904.05657.pdf)
   - [Deep learning theory review: An optimal control and dynamical systems perspective](https://arxiv.org/pdf/1908.10920)
   - [Selection dynamics for deep neural networks (2019)](https://arxiv.org/pdf/1905.09076.pdf)
 - Implementations:
