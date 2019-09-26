@@ -1,0 +1,30 @@
+- Neural networks as ODE discretizations:
+  - [A theoretical framework for back-propagation (1988)](https://raw.githubusercontent.com/suriyadeepan/deeplearning/master/doc/01_ConceptsInNN/04_TheoreticalFrameworkForBP.pdf)
+  - [Double continuum limit of deep neural networks (2017)](https://www.padl.ws/papers/Paper%2025.pdf)
+  - [A proposal on machine learning via dynamical systems (2017)](https://link.springer.com/article/10.1007/s40304-017-0103-z)
+  - [A Mean-Field Optimal Control Formulation of
+Deep Learning (2018)](https://arxiv.org/abs/1807.01083)
+  - [Reversible architectures for arbitrarily deep residual neural
+networks (2018)](https://www.aaai.org/ocs/index.php/AAAI/AAAI18/paper/download/16517/16577)
+  - [Stable architectures for deep neural networks (2017)](https://arxiv.org/pdf/1705.03341.pdf)
+  - [Deep Neural Networks Motivated by Partial Differential Equations (2018)](https://arxiv.org/pdf/1804.04272.pdf)
+  - [An Optimal Control Approach to Deep Learning and Applications to Discrete-Weight Neural Networks (2018)](https://arxiv.org/pdf/1803.01299.pdf)
+  - [Machine learning: Deepest
+learning as statistical data assimilation problems (2018)](https://www.mitpressjournals.org/doi/full/10.1162/neco_a_01094)
+  - [Deep Limits of Residual Neural Networks (2019)](https://arxiv.org/abs/1810.11741)
+  - [Deep learning as optimal control problems: models and numerical methods (2019)](https://arxiv.org/pdf/1904.05657.pdf)
+  - [Deep learning theory review: An optimal control and dynamical systems perspective](https://arxiv.org/pdf/1908.10920)
+  - [Selection dynamics for deep neural networks (2019)](https://arxiv.org/pdf/1905.09076.pdf)
+- Implementations:
+  - [Neural Ordinary Differential Equations (2018)](https://papers.nips.cc/paper/7892-neural-ordinary-differential-equations.pdf)
+  - [DiffEqFlux.jl — A Julia Library for
+Neural Differential Equations](https://arxiv.org/pdf/1902.02376.pdf)
+  - [ANODE: Unconditionally Accurate
+Memory-Efficient Gradients for Neural ODEs](https://arxiv.org/abs/1902.10298)
+- Using NNs to solve differential equations:
+  - [The Neural Network Approach to Inverse Problems in Differential Equations (2019)](https://arxiv.org/abs/1901.07758)
+  - [Hidden physics models: Machine learning of nonlinear partial
+differential equations (2018)](https://arxiv.org/pdf/1708.00588)
+  - [Multistep neural networks for data-driven discovery of nonlinear dynamical systems (2018)](https://arxiv.org/pdf/1801.01236)
+  - [Numerical Gaussian processes for
+time-dependent and nonlinear partial differential equations (2018)](https://epubs.siam.org/doi/pdf/10.1137/17M1120762)
