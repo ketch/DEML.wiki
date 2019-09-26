@@ -7,7 +7,7 @@ Deep Learning (2018)](https://arxiv.org/abs/1807.01083)
   - [Reversible architectures for arbitrarily deep residual neural
 networks (2018)](https://www.aaai.org/ocs/index.php/AAAI/AAAI18/paper/download/16517/16577)
   - [Stable architectures for deep neural networks (2017)](https://arxiv.org/pdf/1705.03341.pdf)
-  - [Deep Neural Networks Motivated by Partial Differential Equations (2018)](https://arxiv.org/pdf/1804.04272.pdf)
+  - (HR) [Deep Neural Networks Motivated by Partial Differential Equations (2018)](https://arxiv.org/pdf/1804.04272.pdf)
   - [An Optimal Control Approach to Deep Learning and Applications to Discrete-Weight Neural Networks (2018)](https://arxiv.org/pdf/1803.01299.pdf)
   - [Machine learning: Deepest
 learning as statistical data assimilation problems (2018)](https://www.mitpressjournals.org/doi/full/10.1162/neco_a_01094)
