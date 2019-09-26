@@ -23,7 +23,7 @@ Neural Differential Equations](https://arxiv.org/pdf/1902.02376.pdf)
 Memory-Efficient Gradients for Neural ODEs](https://arxiv.org/abs/1902.10298)
 - Using NNs to solve differential equations:
   - [The Neural Network Approach to Inverse Problems in Differential Equations (2019)](https://arxiv.org/abs/1901.07758)
-  - [Hidden physics models: Machine learning of nonlinear partial
+  - (M.S.) [Hidden physics models: Machine learning of nonlinear partial
 differential equations (2018)](https://arxiv.org/pdf/1708.00588)
   - [Multistep neural networks for data-driven discovery of nonlinear dynamical systems (2018)](https://arxiv.org/pdf/1801.01236)
   - [Numerical Gaussian processes for
