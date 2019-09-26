@@ -28,3 +28,13 @@ differential equations (2018)](https://arxiv.org/pdf/1708.00588)
   - [Multistep neural networks for data-driven discovery of nonlinear dynamical systems (2018)](https://arxiv.org/pdf/1801.01236)
   - [Numerical Gaussian processes for
 time-dependent and nonlinear partial differential equations (2018)](https://epubs.siam.org/doi/pdf/10.1137/17M1120762)
+
+
+## Questions to answer:
+- Is it purely theoretical or are there computational tests?
+  - If there are tests, what kinds of problems are tackled and how good is the performance?
+- Which machine learning algorithms do they deal with?  (e.g. Residual networks, CNNs, etc.)
+- Which aspects of differential equations do they deal with? (e.g. initial value problems, control problems, mean-field games, etc.)
+- What are the new/original theoretical ideas?
+- What specific computational tools do they use or suggest using?
+- Other unique insights from this work?
