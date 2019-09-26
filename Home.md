@@ -1,4 +1,7 @@
+[[Literature]]
+
 [[Julia resources]]
+
 
 - Class 1 resources:
     - [Deep learning for applied mathematicians](https://arxiv.org/abs/1801.05894)
