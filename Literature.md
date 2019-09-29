@@ -8,6 +8,16 @@ Deep Learning (2018)](https://arxiv.org/abs/1807.01083)
 networks (2018)](https://www.aaai.org/ocs/index.php/AAAI/AAAI18/paper/download/16517/16577)
   - [Stable architectures for deep neural networks (2017)](https://arxiv.org/pdf/1705.03341.pdf)
   - (HR) [Deep Neural Networks Motivated by Partial Differential Equations (2018)](https://arxiv.org/pdf/1804.04272.pdf)
+    - The authors propose to interpret convolutions as linear combinations of discrete average & derivative
+    operators. Consequently, residual CNNs can be seen as time discretizations of nonlinear PDEs.
+    Similar to the success of PDE methods in image processing, they envision a better understanding and
+    theory driven development of machine learning tools using this interpretation. For example, results on
+    well-posedness & stability or reversibility (to save memory during backpropagation, cf. adjoint solve)
+    can be useful.
+    Additionally, they propose three different kinds of CNN building blocks motivated by parabolic and
+    first & second order hyperbolic PDEs. They report that the accuracy of their schemes is comparable
+    to state of the art methods. However, they do not provide code to reproduce their tests.
+    - A follow-up work is [Fully Hyperbolic Convolutional Neural Networks (2019)](https://arxiv.org/abs/1905.10484).
   - [An Optimal Control Approach to Deep Learning and Applications to Discrete-Weight Neural Networks (2018)](https://arxiv.org/pdf/1803.01299.pdf)
   - [Machine learning: Deepest
 learning as statistical data assimilation problems (2018)](https://www.mitpressjournals.org/doi/full/10.1162/neco_a_01094)
