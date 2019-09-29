@@ -35,7 +35,7 @@ Memory-Efficient Gradients for Neural ODEs](https://arxiv.org/abs/1902.10298)
   - [The Neural Network Approach to Inverse Problems in Differential Equations (2019)](https://arxiv.org/abs/1901.07758)
   - (M.S.) [Hidden physics models: Machine learning of nonlinear partial
 differential equations (2018)](https://arxiv.org/pdf/1708.00588)
-  - [Multistep neural networks for data-driven discovery of nonlinear dynamical systems (2018)](https://arxiv.org/pdf/1801.01236)
+  - (I.R.) [Multistep neural networks for data-driven discovery of nonlinear dynamical systems (2018)](https://arxiv.org/pdf/1801.01236)
   - [Numerical Gaussian processes for
 time-dependent and nonlinear partial differential equations (2018)](https://epubs.siam.org/doi/pdf/10.1137/17M1120762)
 
