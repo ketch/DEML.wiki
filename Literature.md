@@ -1,7 +1,7 @@
 - Neural networks as ODE discretizations:
   - [A theoretical framework for back-propagation (1988)](https://raw.githubusercontent.com/suriyadeepan/deeplearning/master/doc/01_ConceptsInNN/04_TheoreticalFrameworkForBP.pdf)
   - [Double continuum limit of deep neural networks (2017)](https://www.padl.ws/papers/Paper%2025.pdf)
-  - [A proposal on machine learning via dynamical systems (2017)](https://link.springer.com/article/10.1007/s40304-017-0103-z)
+  - (DRP) [A proposal on machine learning via dynamical systems (2017)](https://link.springer.com/article/10.1007/s40304-017-0103-z)
   - [A Mean-Field Optimal Control Formulation of
 Deep Learning (2018)](https://arxiv.org/abs/1807.01083)
   - (DK) [Reversible architectures for arbitrarily deep residual neural
