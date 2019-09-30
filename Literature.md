@@ -40,7 +40,12 @@ differential equations (2018)](https://arxiv.org/pdf/1708.00588)
   - (I.R.) [Multistep neural networks for data-driven discovery of nonlinear dynamical systems (2018)](https://arxiv.org/pdf/1801.01236)
   - [Numerical Gaussian processes for
 time-dependent and nonlinear partial differential equations (2018)](https://epubs.siam.org/doi/pdf/10.1137/17M1120762)
-
+- Optimization algorithms as discretizations of dynamical systems
+  - [Integration Methods and Accelerated Optimization Algorithms](https://arxiv.org/pdf/1702.06751)
+  - [Direct Runge-Kutta discretization achieves acceleration](https://papers.nips.cc/paper/7646-direct-runge-kutta-discretization-achieves-acceleration.pdf)
+  - [A Lyapunov analysis for accelerated gradient methods: From deterministic to stochastic case](https://arxiv.org/pdf/1908.07861)
+  - [Understanding the acceleration phenomenon via high-resolution differential equations](https://arxiv.org/pdf/1810.08907)
+  - [Acceleration via Symplectic Discretization of High-Resolution Differential Equations](https://arxiv.org/abs/1902.03694)
 
 ## Questions to answer:
 - Is it purely theoretical or are there computational tests?
