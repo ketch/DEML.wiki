@@ -25,6 +25,8 @@ learning as statistical data assimilation problems (2018)](https://www.mitpressj
   - (EvS) [Deep learning as optimal control problems: models and numerical methods (2019)](https://arxiv.org/pdf/1904.05657.pdf)
   - [Deep learning theory review: An optimal control and dynamical systems perspective](https://arxiv.org/pdf/1908.10920)
   - [Selection dynamics for deep neural networks (2019)](https://arxiv.org/pdf/1905.09076.pdf)
+  - [Deep neural networks, generic universal interpolation, and controlled ODEs](https://arxiv.org/pdf/1908.07838.pdf)
+  - [Approximation Capabilities of Neural Ordinary Differential Equations (2019)](https://arxiv.org/pdf/1907.12998.pdf)
 - Implementations:
   - [Neural Ordinary Differential Equations (2018)](https://papers.nips.cc/paper/7892-neural-ordinary-differential-equations.pdf)
   - [DiffEqFlux.jl — A Julia Library for
