@@ -6,6 +6,7 @@
 Deep Learning (2018)](https://arxiv.org/abs/1807.01083)
   - (DK) [Reversible architectures for arbitrarily deep residual neural
 networks (2018)](https://www.aaai.org/ocs/index.php/AAAI/AAAI18/paper/download/16517/16577)
+    - The main idea is to avoid vanishing or exploding gradients by forcing the NN to be a conservative discretization of a conservative dynamical system.  This is achieved by choosing an appropriate activation function and ODE solver.
   - [Stable architectures for deep neural networks (2017)](https://arxiv.org/pdf/1705.03341.pdf)
   - (HR) [Deep Neural Networks Motivated by Partial Differential Equations (2018)](https://arxiv.org/pdf/1804.04272.pdf)
     - The authors propose to interpret convolutions as linear combinations of discrete average & derivative
