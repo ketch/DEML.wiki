@@ -28,12 +28,15 @@ learning as statistical data assimilation problems (2018)](https://www.mitpressj
   - [Selection dynamics for deep neural networks (2019)](https://arxiv.org/pdf/1905.09076.pdf)
   - [Deep neural networks, generic universal interpolation, and controlled ODEs](https://arxiv.org/pdf/1908.07838.pdf)
   - [Approximation Capabilities of Neural Ordinary Differential Equations (2019)](https://arxiv.org/pdf/1907.12998.pdf)
+  - Parallel-in-time discretizations: [Layer-Parallel Training of Deep Residual Neural Networks(2019)](https://arxiv.org/abs/1812.04352)
+  - Semi-implicit discretizations: [IMEXnet: A Forward Stable Deep Neural Network](https://arxiv.org/abs/1903.02639)
 - Implementations:
   - [Neural Ordinary Differential Equations (2018)](https://papers.nips.cc/paper/7892-neural-ordinary-differential-equations.pdf)
   - [DiffEqFlux.jl — A Julia Library for
 Neural Differential Equations](https://arxiv.org/pdf/1902.02376.pdf)
   - [ANODE: Unconditionally Accurate
 Memory-Efficient Gradients for Neural ODEs](https://arxiv.org/abs/1902.10298)
+  - [Convolutional Neural Networks combined with Runge-Kutta Methods(2019)](https://arxiv.org/abs/1802.08831)
 - Using NNs to solve differential equations:
   - [The Neural Network Approach to Inverse Problems in Differential Equations (2019)](https://arxiv.org/abs/1901.07758)
   - (M.S.) [Hidden physics models: Machine learning of nonlinear partial
