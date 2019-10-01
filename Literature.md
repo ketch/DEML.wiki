@@ -30,6 +30,7 @@ learning as statistical data assimilation problems (2018)](https://www.mitpressj
   - [Approximation Capabilities of Neural Ordinary Differential Equations (2019)](https://arxiv.org/pdf/1907.12998.pdf)
   - Parallel-in-time discretizations: [Layer-Parallel Training of Deep Residual Neural Networks(2019)](https://arxiv.org/abs/1812.04352)
   - Semi-implicit discretizations: [IMEXnet: A Forward Stable Deep Neural Network](https://arxiv.org/abs/1903.02639)
+    - See also [Robust learning with implicit residual networks](https://arxiv.org/abs/1905.10479)
 - Implementations:
   - [Neural Ordinary Differential Equations (2018)](https://papers.nips.cc/paper/7892-neural-ordinary-differential-equations.pdf)
   - [DiffEqFlux.jl — A Julia Library for
