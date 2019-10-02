@@ -37,4 +37,7 @@ Relatively Shallow Networks](https://arxiv.org/pdf/1605.06431.pdf)
 - Class 9: Partial [[Literature]] review
 - Class 10 resources:
     - [Basic explanation of the vanishing gradient problem](https://towardsdatascience.com/the-vanishing-gradient-problem-69bf08b15484)
+    - [Symplectic Runge–Kutta Schemes](https://epubs.siam.org/doi/pdf/10.1137/151002769)
     - [Geometric Numerical Integration](https://link.springer.com/book/10.1007%2F978-3-662-05018-7)
+    - [Reversible architectures for arbitrarily deep residual neural
+networks (2018)](https://www.aaai.org/ocs/index.php/AAAI/AAAI18/paper/download/16517/16577)
