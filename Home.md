@@ -34,3 +34,7 @@ Relatively Shallow Networks](https://arxiv.org/pdf/1605.06431.pdf)
     - [Section 3.1 of this paper](https://epubs.siam.org/doi/pdf/10.1137/151002769)
     - [Section I.14 of Hairer, Norsett, & Wanner](https://link.springer.com/book/10.1007%2F978-3-540-78862-1)
     - [An Introduction to the Adjoint Approach to Design](https://link.springer.com/content/pdf/10.1023/A:1011430410075.pdf)
+- Class 9: Partial [[Literature]] review
+- Class 10 resources:
+    - [Basic explanation of the vanishing gradient problem](https://towardsdatascience.com/the-vanishing-gradient-problem-69bf08b15484)
+    - [Geometric Numerical Integration](https://link.springer.com/book/10.1007%2F978-3-662-05018-7)
