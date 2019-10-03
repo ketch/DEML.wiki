@@ -1,5 +1,7 @@
 [[Literature]]
 
+[[Potential research questions]]
+
 [[Julia resources]]
 
 
