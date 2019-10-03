@@ -41,3 +41,5 @@ Relatively Shallow Networks](https://arxiv.org/pdf/1605.06431.pdf)
     - [Geometric Numerical Integration](https://link.springer.com/book/10.1007%2F978-3-662-05018-7)
     - [Reversible architectures for arbitrarily deep residual neural
 networks (2018)](https://www.aaai.org/ocs/index.php/AAAI/AAAI18/paper/download/16517/16577)
+- Class 11 resources:
+    - [Integration Methods and Accelerated Optimization Algorithms](https://arxiv.org/pdf/1702.06751.pdf)
