@@ -1,0 +1,2 @@
+- Contractivity of numerical ODE solvers and stability?
+- Instability inhibited by regularization?
