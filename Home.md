@@ -43,5 +43,7 @@ Relatively Shallow Networks](https://arxiv.org/pdf/1605.06431.pdf)
     - [Geometric Numerical Integration](https://link.springer.com/book/10.1007%2F978-3-662-05018-7)
     - [Reversible architectures for arbitrarily deep residual neural
 networks (2018)](https://www.aaai.org/ocs/index.php/AAAI/AAAI18/paper/download/16517/16577)
+    - [Instability: Panda → Gibbon](https://arxiv.org/abs/1412.6572)
+    - [Instability: Automatic Driving](https://arxiv.org/abs/1705.06640)
 - Class 11 resources:
     - [Integration Methods and Accelerated Optimization Algorithms](https://arxiv.org/pdf/1702.06751.pdf)
