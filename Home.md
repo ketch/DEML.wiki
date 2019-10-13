@@ -47,3 +47,6 @@ networks (2018)](https://www.aaai.org/ocs/index.php/AAAI/AAAI18/paper/download/1
     - [Instability: Automatic Driving](https://arxiv.org/abs/1705.06640)
 - Class 11 resources:
     - [Integration Methods and Accelerated Optimization Algorithms](https://arxiv.org/pdf/1702.06751.pdf)
+- Class 12 resources:
+    - [ANODE: Unconditionally Accurate
+Memory-Efficient Gradients for Neural ODEs](https://arxiv.org/pdf/1902.10298.pdf)
