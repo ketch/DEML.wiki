@@ -50,6 +50,6 @@ networks (2018)](https://www.aaai.org/ocs/index.php/AAAI/AAAI18/paper/download/1
 - Class 12 resources:
     - [ANODE: Unconditionally Accurate
 Memory-Efficient Gradients for Neural ODEs](https://arxiv.org/pdf/1902.10298.pdf)
+    - [Reddit debate among authors of this and other papers](https://www.reddit.com/r/MachineLearning/comments/c5xzo1/r_neural_odes/)
 - Class 13 resources:
     - [Multilayer Sparse Least Squares Migration=Deep Convolutional Neural Network](https://arxiv.org/abs/1904.09321)
-    - [Reddit debate among authors of this and other papers](https://www.reddit.com/r/MachineLearning/comments/c5xzo1/r_neural_odes/)
