@@ -51,6 +51,7 @@ time-dependent and nonlinear partial differential equations (2018)](https://epub
   - [A Lyapunov analysis for accelerated gradient methods: From deterministic to stochastic case](https://arxiv.org/pdf/1908.07861)
   - [Understanding the acceleration phenomenon via high-resolution differential equations](https://arxiv.org/pdf/1810.08907)
   - [Acceleration via Symplectic Discretization of High-Resolution Differential Equations](https://arxiv.org/abs/1902.03694)
+ - [Laplacian Smoothing Gradient Descent](https://arxiv.org/abs/1806.06317)
 
 ## Questions to answer:
 - Is it purely theoretical or are there computational tests?
