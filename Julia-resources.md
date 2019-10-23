@@ -1,3 +1,7 @@
+[The Julia Manual](https://docs.julialang.org/en/v1/)
+
+[Julia Discourse Q&A](https://discourse.julialang.org/)
+
 Run Julia in a Jupyter notebook in the cloud, for free: [juliabox.com](http://juliabox.com)
 
 [Instructions for installing Julia and related tools locally](http://ucidatascienceinitiative.github.io/IntroToJulia/Html/ToolingDocumentationCommunity)
