@@ -53,3 +53,6 @@ Memory-Efficient Gradients for Neural ODEs](https://arxiv.org/pdf/1902.10298.pdf
     - [Reddit debate among authors of this and other papers](https://www.reddit.com/r/MachineLearning/comments/c5xzo1/r_neural_odes/)
 - Class 13 resources:
     - [Multilayer Sparse Least Squares Migration=Deep Convolutional Neural Network](https://arxiv.org/abs/1904.09321)
+- Fluxdiffeq resources:
+    - [Blog post](https://julialang.org/blog/2019/01/fluxdiffeq)
+    - [Examples in model-zoo](https://github.com/FluxML/model-zoo/tree/da4156b4a9fb0d5907dcb6e21d0e78c72b6122e0/other/diffeq)
