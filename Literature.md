@@ -44,7 +44,7 @@ Memory-Efficient Gradients for Neural ODEs](https://arxiv.org/abs/1902.10298)
   - (M.S.) [Hidden physics models: Machine learning of nonlinear partial
 differential equations (2018)](https://arxiv.org/pdf/1708.00588)
   - (I.R.) [Multistep neural networks for data-driven discovery of nonlinear dynamical systems (2018)](https://arxiv.org/pdf/1801.01236)
-  - [Numerical Gaussian processes for
+  - (M.S.) [Numerical Gaussian processes for
 time-dependent and nonlinear partial differential equations (2018)](https://epubs.siam.org/doi/pdf/10.1137/17M1120762)
 - Optimization algorithms as discretizations of dynamical systems
   - (Discussed) [Integration Methods and Accelerated Optimization Algorithms](https://arxiv.org/pdf/1702.06751)
