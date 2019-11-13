@@ -33,6 +33,7 @@ learning as statistical data assimilation problems (2018)](https://www.mitpressj
     - See also [Robust learning with implicit residual networks](https://arxiv.org/abs/1905.10479)
   - (HR)  [Augmented Neural ODEs](https://arxiv.org/abs/1904.01681)
     - [NeurIPS 2019 Poster](https://emiliendupont.github.io/neurips2019_anode_poster.pdf)
+    - [GitHub repository with code and visualizations](https://github.com/EmilienDupont/augmented-neural-odes)
 - Implementations:
   - (Discussed) [Neural Ordinary Differential Equations (2018)](https://papers.nips.cc/paper/7892-neural-ordinary-differential-equations.pdf)
   - (Discussed) [DiffEqFlux.jl — A Julia Library for
