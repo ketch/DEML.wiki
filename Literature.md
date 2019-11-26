@@ -48,6 +48,7 @@ differential equations (2018)](https://arxiv.org/pdf/1708.00588)
   - (I.R.) [Multistep neural networks for data-driven discovery of nonlinear dynamical systems (2018)](https://arxiv.org/pdf/1801.01236)
   - (M.S.) [Numerical Gaussian processes for
 time-dependent and nonlinear partial differential equations (2018)](https://epubs.siam.org/doi/pdf/10.1137/17M1120762)
+  - [NeuPDE: Neural Network Based Ordinary and Partial Differential Equations for Modeling Time-Dependent Data (2019)](https://arxiv.org/abs/1908.03190)
 - Optimization algorithms as discretizations of dynamical systems
   - (Discussed) [Integration Methods and Accelerated Optimization Algorithms](https://arxiv.org/pdf/1702.06751)
   - [Direct Runge-Kutta discretization achieves acceleration](https://papers.nips.cc/paper/7646-direct-runge-kutta-discretization-achieves-acceleration.pdf)
